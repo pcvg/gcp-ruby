@@ -3,7 +3,7 @@ Google Cloud capable Docker image for Ruby.
 
 ## Features
 
-- Ruby 3.4.13
+- Ruby 4.1.0
 - Node.js v22
 - gcloud
 - Bundler
